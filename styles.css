@@ -1,0 +1,187 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+.stApp {
+  background: #f7f8fc;
+}
+
+.block-container {
+  padding-top: 20px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+section[data-testid="stSidebar"] {
+  background: white;
+  border-right: 1px solid #ececf5;
+}
+
+.logo-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #6c4df6;
+}
+
+.subtitle {
+  color: #777;
+  margin-top: -10px;
+}
+
+.side-heading {
+  color: #6c4df6;
+  font-size: 32px;
+}
+
+.tips-card {
+  background: #f5f7ff;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid #e8eaff;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.header h1 {
+  font-size: 56px;
+  font-weight: 700;
+  color: #1f2430;
+  margin-bottom: 5px;
+}
+
+.header p {
+  font-size: 22px;
+  color: #666;
+}
+
+/* ==========================
+   UPLOAD CARD
+========================== */
+
+.card {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #ececf5;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.card h2 {
+  color: #6c4df6;
+  margin: 0;
+  font-size: 32px;
+}
+
+/* ==========================
+   FILE UPLOADER
+========================== */
+
+[data-testid="stFileUploader"] {
+  background: white;
+  border: 2px dashed #d8d2ff;
+  border-radius: 20px;
+  padding: 50px 20px;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+  border: none !important;
+  background: transparent !important;
+}
+
+[data-testid="stFileUploader"] section {
+  padding: 20px;
+}
+
+/* Hide extra text */
+[data-testid="stFileUploader"] small {
+  display: none;
+}
+
+/* ==========================
+   IMAGE PREVIEW
+========================== */
+
+img {
+  border-radius: 18px;
+}
+
+.stImage {
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.stButton > button {
+  width: 100%;
+  height: 60px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(90deg, #7b4dff, #5f34d6);
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.stButton > button:hover {
+  color: white;
+}
+
+/* ==========================
+   RESULT CARD
+========================== */
+
+.result-card {
+  background: white;
+  border: 1px solid #ececf5;
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.caption-box {
+  background: #f5fff7;
+  border: 1px solid #d6f1dc;
+  border-radius: 16px;
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* ==========================
+   HASHTAGS
+========================== */
+
+.hash-title {
+  color: #6c4df6;
+  margin-top: 20px;
+}
+
+.chip {
+  display: inline-block;
+  background: #f5f3ff;
+  color: #6c4df6;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  padding: 10px 18px;
+  margin: 5px;
+  font-weight: 500;
+}
+
+/* ==========================
+   ROBOT IMAGE
+========================== */
+
+.robot {
+  margin-top: 20px;
+  border-radius: 20px;
+}
